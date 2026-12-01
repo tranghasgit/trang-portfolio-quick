@@ -41,11 +41,7 @@
 body{
   max-width: 100%;
   margin: 0 auto;
-  /* background-color: rgb(241, 249, 225); */
-  /* background-color: rgb(219, 219, 219); */
-  /* background-color: rgb(48, 28, 1); */
-  background-color: white;
-  /* color: rgb(27, 84, 255); */
+  background-color: #ededed;
   color: black;
   overflow-x: hidden;
   font-family: "IBM Plex Sans", sans-serif;
@@ -64,13 +60,10 @@ body {
 }
 
 a{
-  /* text-decoration: underline; */
   text-decoration: none;
-  /* color: rgb(27, 84, 255); */
   color: black;
 }
 a:visited{
-  /* color: rgb(27, 84, 255); */
   color: black;
 }
 
@@ -113,38 +106,23 @@ li a:visited {
 img{
   display: block;
   max-width:100%;
-  /* max-height:60em; */
   width: auto;
   height: auto;
 }
 
 p{
-  line-height: 1.2em;
+  line-height: 1.3em;
   margin-bottom: 0;
 }
 
+/* CUSTOM STYLES */
 .new-soon{
   width: 62%;
   margin: auto;
   padding-top: 1.8em;
-  text-align: center;
+  text-align: left;
   display: flex;
   flex-direction: column;
-
-  /* background-color: red; */
-}
-
-@media only screen and (max-width: 600px) {
-  .new-soon{
-    width: 98%;
-    margin: auto;
-    padding-top: 1.8em;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-
-    /* background-color: red; */
-  }
 }
 
 .new-soon a:hover{
@@ -152,56 +130,24 @@ p{
 }
 .new-soon .p_new-soon:last-child{
   padding-bottom: 2em;
-  /* background-color: red; */
 }
 .email{
-  /* color: rgb(27, 84, 255); */
   color: black;
 }
-
-.menu-cap{
-  font-size: 0.5em;
-  display: flex;
-  justify-content: space-around;
-}
-.menu-cap p{
-  text-align: center;
-  font-style: italic;
-}
-
-.fw-img{
-  width: 100%;
-  display: inline-flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-}
-.fw-img img{
-  width: 49.5%;
-  margin-bottom: 1%;
-}
 .new-soon p{
-  /* text-align: left; */
   font-size: 0.8em;
 }
 
-.main-image{
-  /* width: 35em; */
-}
-
 #vegetables{
   font-family: "FA";
 }
 #vegetables{
-  /* color:rgb(52, 138, 0); */
-  /* color: rgb(27, 84, 255); */
   color: black;
 }
 #coffee{
   font-family: "FA";
 }
 #coffee{
-  /* color:rgb(227, 82, 0); */
-  /* color: rgb(27, 84, 255); */
   color: black;
 }
 #store{
@@ -209,4 +155,68 @@ p{
 }
 #store:hover{
   font-family: inherit;
+}
+
+@media only screen and (max-width: 600px) {
+  .new-soon{
+    width: 96%;
+    margin: auto;
+    padding-top: 1.8em;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .new-soon a:hover{
+    color: grey;
+  }
+  .new-soon .p_new-soon:last-child{
+    padding-bottom: 2em;
+  }
+  .email{
+    color: black;
+  }
+  .new-soon p{
+    font-size: 0.8em;
+  }
+  .new-soon .main-image{
+    width: 100%;
+  }
+  .new-soon .title{
+    margin-top: 0;
+    text-align: center;
+  }
+  .cv{
+    margin: 0 auto;
+    width: 96%;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size:0.8em;
+
+    /* background-color: red; */
+  }
+  .cv .col{
+    width:100%;
+    padding-top: 5em;
+    padding-bottom: 2.8em;
+
+    /* background-color: yellow; */
+  }
+  .cv .col p{
+    margin:0em 0em 1em 0em;
+    text-align: center;
+  }
+
+  .bullet{
+    font-family: "FA";
+  }
+  #cv-design{
+    margin-top: 5em;
+  }
+  .title-letter{
+    font-size: 5em;
+  }
+
+
 }
