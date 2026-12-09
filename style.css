@@ -3,7 +3,7 @@ body{
   padding:0;
   background: black;
   font-family: sans-serif;
-  font-size: 1.1em;
+  font-size: 1.08em;
   letter-spacing: 0.1em;
 }
 a{
@@ -28,7 +28,7 @@ a:hover{
   margin-right: 1em;
 }
 .contacts{
-  margin-bottom: 20em;
+  margin-bottom: 12em;
 }
 .img{
   display:flex;
